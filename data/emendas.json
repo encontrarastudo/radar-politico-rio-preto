@@ -278,14 +278,14 @@
     {
      "id": 23569,
      "val": 500000.0,
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou",
      "sit": "Emenda aprovada, em processo de repasse dos recursos para do",
      "ano": "2026"
     },
     {
      "id": 27257,
      "val": 400000.0,
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou",
      "sit": "Emenda aprovada, em processo de repasse dos recursos para do",
      "ano": "2026"
     },
@@ -299,28 +299,28 @@
     {
      "id": 27251,
      "val": 302932.04,
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou",
      "sit": "Emenda aprovada, em processo de repasse dos recursos para do",
      "ano": "2026"
     },
     {
      "id": 27258,
      "val": 300140.05,
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou",
      "sit": "Emenda aprovada, em processo de repasse dos recursos para do",
      "ano": "2026"
     },
     {
      "id": 19430,
      "val": 300000.0,
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou",
      "sit": "Emenda aprovada, em processo de repasse dos recursos para do",
      "ano": "2026"
     },
     {
      "id": 77,
      "val": 300000.0,
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou",
      "sit": "Emenda aprovada, em processo de repasse dos recursos para do",
      "ano": "2026"
     },
@@ -341,7 +341,7 @@
     {
      "id": 27249,
      "val": 250000.0,
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou",
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária p",
      "ano": "2026"
     },
@@ -369,7 +369,7 @@
     {
      "id": 73,
      "val": 150000.0,
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou",
      "sit": "Emenda aprovada, em processo de repasse dos recursos para do",
      "ano": "2026"
     },
@@ -383,14 +383,14 @@
     {
      "id": 27252,
      "val": 100000.0,
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou",
      "sit": "Emenda aprovada, em processo de repasse dos recursos para do",
      "ano": "2026"
     },
     {
      "id": 15231,
      "val": 100000.0,
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou",
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária p",
      "ano": "2026"
     },
@@ -404,7 +404,7 @@
     {
      "id": 46,
      "val": 80940.05,
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou",
      "sit": "Emenda aprovada, em processo de repasse dos recursos para do",
      "ano": "2026"
     },
@@ -446,7 +446,7 @@
     {
      "id": 27253,
      "val": 30000.0,
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou",
      "sit": "Emenda aprovada, em processo de repasse dos recursos para do",
      "ano": "2026"
     }
@@ -1218,7 +1218,10 @@
      "val": 100000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "PARA PAGAMENTO DE DESPESAS / ATIVIDADES DESENVOLVIDAS"
+     "obj": "PARA PAGAMENTO DE DESPESAS / ATIVIDADES DESENVOLVIDAS",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Plano_de_Trabalho_Emenda_250_assinado_assinado_880448af5a.pdf"
+     }
     },
     {
      "ano": "2026",
@@ -1364,11 +1367,11 @@
     {
      "ano": "2026",
      "ben": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE S J R PRETO",
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela necessidade de ampliação da capacidade de atendim",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou tratamento oncológico atendidos pela Santa Casa d",
      "val": 30000.0,
      "pago": 0.0,
      "sit": "Emenda aprovada, em processo de repasse dos recursos para dotação orça",
-     "obj": "CONSTRUÇÃO COMPLEXO DE ONCOLOGIA"
+     "obj": "Aquisição de cinco hospitalares novos: um tomógrafo computadorizado, uma autoclave a vapor, uma mesa cirúrgica, um carrinho de anestesia com BIS (índice bispectral) e uma"
     },
     {
      "ano": "2026",
@@ -1488,11 +1491,11 @@
     {
      "ano": "2026",
      "ben": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE S J R PRETO",
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela necessidade de ampliação da capacidade de atendim",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou tratamento oncológico atendidos pela Santa Casa d",
      "val": 300140.05,
      "pago": 0.0,
      "sit": "Emenda aprovada, em processo de repasse dos recursos para dotação orça",
-     "obj": "CONSTRUÇÃO COMPLEXO DE ONCOLOGIA"
+     "obj": "Aquisição de cinco hospitalares novos: um tomógrafo computadorizado, uma autoclave a vapor, uma mesa cirúrgica, um carrinho de anestesia com BIS (índice bispectral) e uma"
     },
     {
      "ano": "2026",
@@ -1963,7 +1966,10 @@
      "val": 40000.0,
      "pago": 0.0,
      "sit": "Emenda aprovada, em processo de repasse dos recursos para dotação orça",
-     "obj": "AQUISIÇÃO DE MATERIAL PERMAMENTE"
+     "obj": "AQUISIÇÃO DE MATERIAL PERMAMENTE",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/EMENDA_304_SMSP_f4c8084d99.pdf"
+     }
     },
     {
      "ano": "2026",
@@ -2140,7 +2146,7 @@
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
      "obj": "EXECUÇÃO DE CONSTRUÇÃO DE LOMBADAS, LOMBOFAIXAS E REDUTORAS DE VELOCIDADE",
      "docs": {
-      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Plano_de_Trabalho_Emenda_411_6784ce5f2c.pdf"
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Plano_de_Trabalho_Emenda_411_r2_d486545f66.pdf"
      }
     },
     {
@@ -2439,11 +2445,11 @@
     {
      "ano": "2026",
      "ben": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE S J R PRETO",
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela necessidade de ampliação da capacidade de atendim",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou tratamento oncológico atendidos pela Santa Casa d",
      "val": 250000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "CONSTRUÇÃO COMPLEXO DE ONCOLOGIA"
+     "obj": "Aquisição de cinco hospitalares novos: um tomógrafo computadorizado, uma autoclave a vapor, uma mesa cirúrgica, um carrinho de anestesia com BIS (índice bispectral) e uma"
     },
     {
      "ano": "2026",
@@ -2683,11 +2689,11 @@
     {
      "ano": "2026",
      "ben": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE S J R PRETO",
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela necessidade de ampliação da capacidade de atendim",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou tratamento oncológico atendidos pela Santa Casa d",
      "val": 150000.0,
      "pago": 0.0,
      "sit": "Emenda aprovada, em processo de repasse dos recursos para dotação orça",
-     "obj": "CONSTRUÇÃO COMPLEXO DE ONCOLOGIA"
+     "obj": "Aquisição de cinco hospitalares novos: um tomógrafo computadorizado, uma autoclave a vapor, uma mesa cirúrgica, um carrinho de anestesia com BIS (índice bispectral) e uma"
     },
     {
      "ano": "2025",
@@ -2834,7 +2840,10 @@
      "val": 30000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "ADEQUAÇÃO DA SEDE (CUSTEIO)"
+     "obj": "ADEQUAÇÃO DA SEDE (CUSTEIO)",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/PT_Emenda_276_SME_c363012260.pdf"
+     }
     },
     {
      "ano": "2025",
@@ -2891,11 +2900,11 @@
     {
      "ano": "2026",
      "ben": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE S J R PRETO",
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela necessidade de ampliação da capacidade de atendim",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou tratamento oncológico atendidos pela Santa Casa d",
      "val": 300000.0,
      "pago": 0.0,
      "sit": "Emenda aprovada, em processo de repasse dos recursos para dotação orça",
-     "obj": "CONSTRUÇÃO COMPLEXO DE ONCOLOGIA"
+     "obj": "Aquisição de cinco hospitalares novos: um tomógrafo computadorizado, uma autoclave a vapor, uma mesa cirúrgica, um carrinho de anestesia com BIS (índice bispectral) e uma"
     },
     {
      "ano": "2026",
@@ -3024,7 +3033,10 @@
      "val": 30000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "MELHORIA ESTRUTURA FÍSICA E EQUIPAMENTOS"
+     "obj": "MELHORIA ESTRUTURA FÍSICA E EQUIPAMENTOS",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/PT_Emenda_102_SME_2ceb0ac1aa.pdf"
+     }
     },
     {
      "ano": "2026",
@@ -3234,11 +3246,11 @@
     {
      "ano": "2026",
      "ben": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE S J R PRETO",
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela necessidade de ampliação da capacidade de atendim",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou tratamento oncológico atendidos pela Santa Casa d",
      "val": 80940.05,
      "pago": 0.0,
      "sit": "Emenda aprovada, em processo de repasse dos recursos para dotação orça",
-     "obj": "CONSTRUÇÃO COMPLEXO DE ONCOLOGIA"
+     "obj": "Aquisição de cinco hospitalares novos: um tomógrafo computadorizado, uma autoclave a vapor, uma mesa cirúrgica, um carrinho de anestesia com BIS (índice bispectral) e uma"
     },
     {
      "ano": "2026",
@@ -3286,7 +3298,10 @@
      "val": 52000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "INSTALAÇÃO DE TOLDO, REFORMA E ADEQUAÇÃO ESPAÇO DESTINADO À HORTA da EM  GOV. ORESTES QUÉRCIA e AQUISIÇÃO DE MATERIAL PERMANENTE para EM ADELAIDE KAUAM"
+     "obj": "INSTALAÇÃO DE TOLDO, REFORMA E ADEQUAÇÃO ESPAÇO DESTINADO À HORTA da EM  GOV. ORESTES QUÉRCIA e AQUISIÇÃO DE MATERIAL PERMANENTE para EM ADELAIDE KAUAM",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/PT_Emenda_232_SME_74f41fd3ca.pdf"
+     }
     },
     {
      "ano": "2026",
@@ -3505,7 +3520,10 @@
      "val": 30000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "CUSTEIO PARA SERVIÇOS DE PINTURA NA EM DARCY RIBEIRO"
+     "obj": "CUSTEIO PARA SERVIÇOS DE PINTURA NA EM DARCY RIBEIRO",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/PT_Emenda_234_SME_67d0c785db.pdf"
+     }
     },
     {
      "ano": "2026",
@@ -3697,11 +3715,11 @@
     {
      "ano": "2026",
      "ben": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE S J R PRETO",
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela necessidade de ampliação da capacidade de atendim",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou tratamento oncológico atendidos pela Santa Casa d",
      "val": 100000.0,
      "pago": 0.0,
      "sit": "Emenda aprovada, em processo de repasse dos recursos para dotação orça",
-     "obj": "CONSTRUÇÃO COMPLEXO DE ONCOLOGIA"
+     "obj": "Aquisição de cinco hospitalares novos: um tomógrafo computadorizado, uma autoclave a vapor, uma mesa cirúrgica, um carrinho de anestesia com BIS (índice bispectral) e uma"
     },
     {
      "ano": "2026",
@@ -3907,7 +3925,7 @@
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
      "obj": "Manutenção das atividades operacionais e à construção de lombadas, lombofaixas e abrigos de ponto de ônibus.",
      "docs": {
-      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Plano_de_Trabalho_Emenda_288_0f9ac57a6f.pdf"
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Plano_de_Trabalho_Emenda_288_6183ffc642.pdf"
      }
     },
     {
@@ -4534,7 +4552,10 @@
      "val": 35000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "REFORMA E AMPLIAÇÃO DA CRECHE"
+     "obj": "REFORMA E AMPLIAÇÃO DA CRECHE",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/PT_Emenda_453_SME_1c9520c8b2.pdf"
+     }
     },
     {
      "ano": "2026",
@@ -4741,11 +4762,11 @@
     {
      "ano": "2026",
      "ben": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE S J R PRETO",
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela necessidade de ampliação da capacidade de atendim",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou tratamento oncológico atendidos pela Santa Casa d",
      "val": 400000.0,
      "pago": 0.0,
      "sit": "Emenda aprovada, em processo de repasse dos recursos para dotação orça",
-     "obj": "CONSTRUÇÃO COMPLEXO DE ONCOLOGIA"
+     "obj": "Aquisição de cinco hospitalares novos: um tomógrafo computadorizado, uma autoclave a vapor, uma mesa cirúrgica, um carrinho de anestesia com BIS (índice bispectral) e uma"
     },
     {
      "ano": "2026",
@@ -4850,11 +4871,11 @@
     {
      "ano": "2026",
      "ben": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE S J R PRETO",
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela necessidade de ampliação da capacidade de atendim",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou tratamento oncológico atendidos pela Santa Casa d",
      "val": 302932.04,
      "pago": 0.0,
      "sit": "Emenda aprovada, em processo de repasse dos recursos para dotação orça",
-     "obj": "CONSTRUÇÃO COMPLEXO DE ONCOLOGIA"
+     "obj": "Aquisição de cinco hospitalares novos: um tomógrafo computadorizado, uma autoclave a vapor, uma mesa cirúrgica, um carrinho de anestesia com BIS (índice bispectral) e uma"
     },
     {
      "ano": "2026",
@@ -5142,7 +5163,10 @@
      "val": 30000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "PARA PAGAMENTO DE DESPESAS / ATIVIDADES DESENVOLVIDAS"
+     "obj": "PARA PAGAMENTO DE DESPESAS / ATIVIDADES DESENVOLVIDAS",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Plano_de_Trabalho_Emenda_83_assinado_assinado_1292017a94.pdf"
+     }
     },
     {
      "ano": "2026",
@@ -5181,11 +5205,11 @@
     {
      "ano": "2026",
      "ben": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE S J R PRETO",
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela necessidade de ampliação da capacidade de atendim",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou tratamento oncológico atendidos pela Santa Casa d",
      "val": 500000.0,
      "pago": 0.0,
      "sit": "Emenda aprovada, em processo de repasse dos recursos para dotação orça",
-     "obj": "CONSTRUÇÃO COMPLEXO DE ONCOLOGIA"
+     "obj": "Aquisição de cinco hospitalares novos: um tomógrafo computadorizado, uma autoclave a vapor, uma mesa cirúrgica, um carrinho de anestesia com BIS (índice bispectral) e uma"
     },
     {
      "ano": "2025",
@@ -5406,7 +5430,7 @@
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
      "obj": "Modernização e implantação\nde sinalização vertical, horizontal e semafórica em áreas de maior risco",
      "docs": {
-      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Plano_de_Trabalho_Emenda_363_49f7a21f51.pdf"
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Plano_de_Trabalho_Emenda_363_5e6d8967ff.pdf"
      }
     },
     {
@@ -5848,7 +5872,7 @@
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
      "obj": "CONSTRUÇÃO DE LOMBADAS E LOMBOFAIXAS",
      "docs": {
-      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Plano_de_Trabalho_Emenda_114_f63b221b8c.pdf"
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Plano_de_Trabalho_Emenda_114_0070844316.pdf"
      }
     },
     {
@@ -6093,7 +6117,10 @@
      "val": 110000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "INTERVENÇÕES VIÁRIAS"
+     "obj": "INTERVENÇÕES VIÁRIAS",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Plano_de_Trabalho_Emenda_262_1_a3fdf2c0c2.pdf"
+     }
     },
     {
      "ano": "2025",
@@ -6107,11 +6134,11 @@
     {
      "ano": "2026",
      "ben": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE S J R PRETO",
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela necessidade de ampliação da capacidade de atendim",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou tratamento oncológico atendidos pela Santa Casa d",
      "val": 100000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "CONSTRUÇÃO COMPLEXO DE ONCOLOGIA"
+     "obj": "Aquisição de cinco hospitalares novos: um tomógrafo computadorizado, uma autoclave a vapor, uma mesa cirúrgica, um carrinho de anestesia com BIS (índice bispectral) e uma"
     },
     {
      "ano": "2026",
@@ -6384,7 +6411,10 @@
      "val": 35000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "CUSTEIO DE R$ 30.000,00 PARA REPAROS E ADEQUAÇÕES NA EM PROFESSORA JACY SALLES DA SILVA E R$ 5.000,00 PARA EM ILDA BARBOSA DOS SANTOS"
+     "obj": "CUSTEIO DE R$ 30.000,00 PARA REPAROS E ADEQUAÇÕES NA EM PROFESSORA JACY SALLES DA SILVA E R$ 5.000,00 PARA EM ILDA BARBOSA DOS SANTOS",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/PT_Emenda_291_SME_64ab5b67f0.pdf"
+     }
     },
     {
      "ano": "2026",
@@ -6489,7 +6519,10 @@
      "val": 30000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "CUSTEIO E MATERIAL PERMANENTE PARA A ESCOLA DE EDUCAÇÃO INFANTIL MARIA INÊS ARNAL - UNIDADE II"
+     "obj": "CUSTEIO E MATERIAL PERMANENTE PARA A ESCOLA DE EDUCAÇÃO INFANTIL MARIA INÊS ARNAL - UNIDADE II",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/PT_Emenda_285_SME_935eb097d6.pdf"
+     }
     },
     {
      "ano": "2026",
@@ -6498,7 +6531,10 @@
      "val": 30000.0,
      "pago": 0.0,
      "sit": "Emenda aprovada, em processo de repasse dos recursos para dotação orça",
-     "obj": "CUSTEIO PARA REPAROS E ADEQUAÇÕES NA EM PROFESSORA ANNA MANTOVANI DE ANDRADE"
+     "obj": "CUSTEIO PARA REPAROS E ADEQUAÇÕES NA EM PROFESSORA ANNA MANTOVANI DE ANDRADE",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/PT_Emenda_292_SME_b5ddb82db9.pdf"
+     }
     },
     {
      "ano": "2026",
@@ -6507,7 +6543,10 @@
      "val": 30000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "CUSTEIO PARA REPAROS E ADEQUAÇÕES NA EM DAUD JORGE SIMÃO"
+     "obj": "CUSTEIO PARA REPAROS E ADEQUAÇÕES NA EM DAUD JORGE SIMÃO",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/PT_Emenda_293_SME_3b38a3902a.pdf"
+     }
     },
     {
      "ano": "2026",
@@ -6774,11 +6813,11 @@
     {
      "ano": "2026",
      "ben": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE S J R PRETO",
-     "fin": "Projeção de aumento da incidência de novos casos de câncer no município de São José do Rio Preto e região, bem como pela necessidade de ampliação da capacidade de atendim",
+     "fin": "Ampliaçao e rnodemizaçao da assistência aos usuários do SUS, prioritariamente aos pacientes com suspeita, diagnóstico ou tratamento oncológico atendidos pela Santa Casa d",
      "val": 300000.0,
      "pago": 0.0,
      "sit": "Emenda aprovada, em processo de repasse dos recursos para dotação orça",
-     "obj": "CONSTRUÇÃO COMPLEXO DE ONCOLOGIA"
+     "obj": "Aquisição de cinco hospitalares novos: um tomógrafo computadorizado, uma autoclave a vapor, uma mesa cirúrgica, um carrinho de anestesia com BIS (índice bispectral) e uma"
     },
     {
      "ano": "2025",
