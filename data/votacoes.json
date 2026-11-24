@@ -75,6 +75,78 @@
   "sid": 4103,
   "sessao": "39ª Sessão Ordinária de 2026",
   "data": "17/11/2026",
+  "materia": "Projeto de Lei Complementar nº 9/2025",
+  "assunto": "Emenda ao projeto de lei complementar do Legislativo Municipal N.º 9/2025",
+  "votos": {
+   "A favor": [
+    46,
+    53,
+    71,
+    73,
+    77,
+    15231,
+    19428,
+    19430,
+    23565,
+    23566,
+    23568,
+    23569,
+    23571,
+    24556,
+    27249,
+    27250,
+    27251,
+    27252,
+    27253,
+    27255,
+    27256,
+    27258
+   ],
+   "Não vota": [
+    27257
+   ]
+  }
+ },
+ {
+  "sid": 4103,
+  "sessao": "39ª Sessão Ordinária de 2026",
+  "data": "17/11/2026",
+  "materia": "Projeto de Lei Complementar nº 9/2025",
+  "assunto": "Emenda ao projeto de lei complementar do Legislativo Municipal N.º 9/2025",
+  "votos": {
+   "A favor": [
+    46,
+    53,
+    71,
+    73,
+    77,
+    15231,
+    19428,
+    19430,
+    23565,
+    23566,
+    23568,
+    23569,
+    23571,
+    24556,
+    27249,
+    27250,
+    27251,
+    27252,
+    27253,
+    27255,
+    27256,
+    27258
+   ],
+   "Não vota": [
+    27257
+   ]
+  }
+ },
+ {
+  "sid": 4103,
+  "sessao": "39ª Sessão Ordinária de 2026",
+  "data": "17/11/2026",
   "materia": "Projeto de Lei nº 138/2026",
   "assunto": "Declara como Patrimônio Cultural Imaterial do Município de São José do Rio Preto o Bloco de Carnaval Toca da Carlota.",
   "votos": {
@@ -105,6 +177,46 @@
    ],
    "Ausente": [
     53
+   ],
+   "Não vota": [
+    27257
+   ]
+  }
+ },
+ {
+  "sid": 4103,
+  "sessao": "39ª Sessão Ordinária de 2026",
+  "data": "17/11/2026",
+  "materia": "Projeto de Lei nº 199/2026",
+  "assunto": "Abre no Orçamento Fiscal do Município, um Crédito Adicional Suplementar no valor de R$ 550.000,00 (quinhentos e cinquenta mil reais), para reforço de dotação orçamentária.",
+  "votos": {
+   "A favor": [
+    53,
+    71,
+    73,
+    19428,
+    19430,
+    23565,
+    23566,
+    23568,
+    23569,
+    23571,
+    24556,
+    27249,
+    27251,
+    27252,
+    27255,
+    27256,
+    27258
+   ],
+   "Contra": [
+    46,
+    77,
+    27250
+   ],
+   "Abstenção": [
+    15231,
+    27253
    ],
    "Não vota": [
     27257
