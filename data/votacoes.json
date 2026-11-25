@@ -1,5 +1,173 @@
 [
  {
+  "sid": 4104,
+  "sessao": "40ª Sessão Ordinária de 2026",
+  "data": "24/11/2026",
+  "materia": "Projeto de Lei Complementar nº 39/2026",
+  "assunto": "Dispõe sobre a isenção do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU) para imóveis situados em logradouros não pavimentados.",
+  "votos": {
+   "A favor": [
+    53,
+    71,
+    73,
+    77,
+    15231,
+    19428,
+    19430,
+    23565,
+    23566,
+    23568,
+    23569,
+    23571,
+    24556,
+    27250,
+    27251,
+    27252,
+    27253,
+    27255,
+    27256,
+    27258
+   ],
+   "Contra": [
+    71,
+    73,
+    19428,
+    23568,
+    23571,
+    24556,
+    27251,
+    27255,
+    27256,
+    27258
+   ],
+   "Ausente": [
+    46,
+    27249
+   ],
+   "Não vota": [
+    27257
+   ]
+  }
+ },
+ {
+  "sid": 4104,
+  "sessao": "40ª Sessão Ordinária de 2026",
+  "data": "24/11/2026",
+  "materia": "Projeto de Lei nº 199/2026",
+  "assunto": "Abre no Orçamento Fiscal do Município, um Crédito Adicional Suplementar no valor de R$ 550.000,00 (quinhentos e cinquenta mil reais), para reforço de dotação orçamentária.",
+  "votos": {
+   "A favor": [
+    53,
+    71,
+    73,
+    19428,
+    19430,
+    23565,
+    23566,
+    23568,
+    23569,
+    23571,
+    24556,
+    27251,
+    27252,
+    27255,
+    27256,
+    27258
+   ],
+   "Contra": [
+    77,
+    15231,
+    27250,
+    27253
+   ],
+   "Ausente": [
+    46,
+    27249
+   ],
+   "Não vota": [
+    27257
+   ]
+  }
+ },
+ {
+  "sid": 4104,
+  "sessao": "40ª Sessão Ordinária de 2026",
+  "data": "24/11/2026",
+  "materia": "Projeto de Lei nº 201/2026",
+  "assunto": "Art. 1º Fica acrescido o Parágrafo Único ao Art. 1º do Projeto de Lei em epígrafe, com a seguinte redação:",
+  "votos": {
+   "A favor": [
+    53,
+    77,
+    15231,
+    23569,
+    27250,
+    27253
+   ],
+   "Contra": [
+    71,
+    73,
+    19428,
+    23565,
+    23566,
+    23568,
+    23571,
+    24556,
+    27251,
+    27255,
+    27256,
+    27257,
+    27258
+   ],
+   "Abstenção": [
+    19430,
+    27252
+   ],
+   "Ausente": [
+    46,
+    27249
+   ]
+  }
+ },
+ {
+  "sid": 4104,
+  "sessao": "40ª Sessão Ordinária de 2026",
+  "data": "24/11/2026",
+  "materia": "Projeto de Lei nº 201/2026",
+  "assunto": "Autoriza o Poder Executivo a contratar operação(ões) de crédito, com a CAIXA ECONÔMICA FEDERAL, e dá outras providências.",
+  "votos": {
+   "A favor": [
+    53,
+    71,
+    73,
+    15231,
+    19428,
+    19430,
+    23565,
+    23566,
+    23568,
+    23571,
+    24556,
+    27251,
+    27252,
+    27255,
+    27256,
+    27257,
+    27258
+   ],
+   "Contra": [
+    77,
+    23569,
+    27250,
+    27253
+   ],
+   "Ausente": [
+    46,
+    27249
+   ]
+  }
+ },
+ {
   "sid": 4103,
   "sessao": "39ª Sessão Ordinária de 2026",
   "data": "17/11/2026",
