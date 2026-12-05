@@ -1,28 +1,28 @@
 # Radar Político de Rio Preto
 
-> Site de transparência, com dados oficiais, sobre os 23 vereadores da Câmara Municipal de São José do Rio Preto (SP), mandato 2025–2028. Presença, proposições e votos, com busca por rua/bairro. Atualizado em 4 de dezembro de 2026.
+> Site de transparência, com dados oficiais, sobre os 23 vereadores da Câmara Municipal de São José do Rio Preto (SP), mandato 2025–2028. Presença, proposições e votos, com busca por rua/bairro. Atualizado em 5 de dezembro de 2026.
 
 ## Vereadores (mandato 2025–2028)
-- Abner Tofanelli (PSB): 28 projetos de lei, 555 indicações, 626 requerimentos, 168 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27253
-- Alex de Carvalho (PSB): 18 projetos de lei, 218 indicações, 607 requerimentos, 23 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27258
-- Alexandre Montenegro (PL): 53 projetos de lei, 1690 indicações, 1099 requerimentos, 45 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27250
-- Anderson Branco (Progressistas): 6 projetos de lei, 401 indicações, 437 requerimentos, 6 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/19428
-- Bruno Marinho (PSB): 6 projetos de lei, 798 indicações, 611 requerimentos, 7 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/23565
-- Bruno Moura (PL): 22 projetos de lei, 818 indicações, 657 requerimentos, 11 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/23566
-- Celso Peixão (MDB): 10 projetos de lei, 1171 indicações, 799 requerimentos, 26 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/71
-- Felipe Alcalá (PL): 70 projetos de lei, 800 indicações, 768 requerimentos, 73 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27249
-- Francisco Junior (União Brasil): 7 projetos de lei, 2070 indicações, 654 requerimentos, 2 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/73
-- Jean Dornelas (MDB): 56 projetos de lei, 1104 indicações, 1075 requerimentos, 178 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/19430
-- João Paulo Rillo (PT): 14 projetos de lei, 177 indicações, 730 requerimentos, 81 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/46
-- Jonathan Santos (Republicanos, 2º Secretário): 16 projetos de lei, 1288 indicações, 630 requerimentos, 68 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27252
-- Jorge Menezes (PSD): 18 projetos de lei, 290 indicações, 476 requerimentos, 11 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/53
-- Júlio Donizete (PSD): 14 projetos de lei, 998 indicações, 616 requerimentos, 6 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/23568
-- Klebinho Kizumba (PL): 16 projetos de lei, 96 indicações, 193 requerimentos, 65 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27256
-- Luciano Julião (PL, Presidente): 24 projetos de lei, 1123 indicações, 726 requerimentos, 120 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27257
-- Márcia Caldas (PL, 3º Secretário): 15 projetos de lei, 1653 indicações, 1120 requerimentos, 79 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27251
-- Odélio Chaves (Podemos): 11 projetos de lei, 1411 indicações, 664 requerimentos, 22 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/23569
-- Paulo Pauléra (Progressistas, Vice-Presidente): 51 projetos de lei, 721 indicações, 796 requerimentos, 378 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/24556
-- Pedro Roberto (Republicanos): 8 projetos de lei, 555 indicações, 680 requerimentos, 45 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/15231
-- Renato Pupo (Avante): 25 projetos de lei, 379 indicações, 953 requerimentos, 77 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/77
-- Rossini Diniz (MDB): 4 projetos de lei, 563 indicações, 401 requerimentos, 0 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/23571
-- Tadeu de Lima (União Brasil): 15 projetos de lei, 253 indicações, 815 requerimentos, 14 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27255
+- Abner Tofanelli (PSB): 28 projetos de lei, 556 indicações, 627 requerimentos, 168 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27253
+- Alex de Carvalho (PSB): 18 projetos de lei, 218 indicações, 608 requerimentos, 23 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27258
+- Alexandre Montenegro (PL): 53 projetos de lei, 1690 indicações, 1101 requerimentos, 45 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27250
+- Anderson Branco (Progressistas): 6 projetos de lei, 401 indicações, 438 requerimentos, 6 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/19428
+- Bruno Marinho (PSB): 6 projetos de lei, 798 indicações, 612 requerimentos, 7 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/23565
+- Bruno Moura (PL): 22 projetos de lei, 818 indicações, 658 requerimentos, 11 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/23566
+- Celso Peixão (MDB): 10 projetos de lei, 1171 indicações, 800 requerimentos, 26 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/71
+- Felipe Alcalá (PL): 70 projetos de lei, 800 indicações, 769 requerimentos, 73 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27249
+- Francisco Junior (União Brasil): 7 projetos de lei, 2070 indicações, 655 requerimentos, 2 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/73
+- Jean Dornelas (MDB): 56 projetos de lei, 1104 indicações, 1077 requerimentos, 178 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/19430
+- João Paulo Rillo (PT): 14 projetos de lei, 177 indicações, 731 requerimentos, 81 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/46
+- Jonathan Santos (Republicanos, 2º Secretário): 16 projetos de lei, 1288 indicações, 631 requerimentos, 68 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27252
+- Jorge Menezes (PSD): 18 projetos de lei, 290 indicações, 477 requerimentos, 11 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/53
+- Júlio Donizete (PSD): 14 projetos de lei, 999 indicações, 617 requerimentos, 6 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/23568
+- Klebinho Kizumba (PL): 16 projetos de lei, 97 indicações, 194 requerimentos, 65 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27256
+- Luciano Julião (PL, Presidente): 24 projetos de lei, 1125 indicações, 727 requerimentos, 120 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27257
+- Márcia Caldas (PL, 3º Secretário): 15 projetos de lei, 1654 indicações, 1121 requerimentos, 79 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27251
+- Odélio Chaves (Podemos): 11 projetos de lei, 1411 indicações, 665 requerimentos, 22 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/23569
+- Paulo Pauléra (Progressistas, Vice-Presidente): 51 projetos de lei, 721 indicações, 797 requerimentos, 378 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/24556
+- Pedro Roberto (Republicanos): 8 projetos de lei, 555 indicações, 681 requerimentos, 45 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/15231
+- Renato Pupo (Avante): 25 projetos de lei, 379 indicações, 955 requerimentos, 77 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/77
+- Rossini Diniz (MDB): 4 projetos de lei, 564 indicações, 402 requerimentos, 0 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/23571
+- Tadeu de Lima (União Brasil): 15 projetos de lei, 253 indicações, 816 requerimentos, 14 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27255
