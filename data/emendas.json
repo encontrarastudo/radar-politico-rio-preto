@@ -2,7 +2,7 @@
  "meta": {
   "n": 638,
   "total_previsto": 60144024.95,
-  "total_pago": 18524751.29,
+  "total_pago": 18572151.29,
   "n_beneficiarios": 123,
   "fonte": "https://www.riopreto.sp.gov.br/transparencia/receitas-e-repasses/emendas-parlamentares"
  },
@@ -2525,7 +2525,7 @@
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
      "obj": "PAGAMENTO DE DESPESAS / ATIVIDADES DESENVOLVIDAS",
      "docs": {
-      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Emenda_39_Funfarme_assinado_assinado_099b4fe788.pdf"
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Emenda_39_Funfarme_assinado_assinado_0442b9796a.pdf"
      }
     },
     {
@@ -3002,7 +3002,7 @@
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
      "obj": "CUSTEIO PARA PAGAMENTO DE DESPESAS / ATIVIDADES DESENVOLVIDAS",
      "docs": {
-      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Emenda_97_Faceres_assinado_assinado_d7385aeb05.pdf"
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Emenda_97_Faceres_assinado_assinado_62bf8bf3f7.pdf"
      }
     },
     {
@@ -3038,7 +3038,7 @@
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
      "obj": "AQUISIÇÃO DE APARELHO DE ULTRASSOM CONTENDO  TRANSDUTOR CONVEXO - TRANSDUTOR ENDOCAVITÁRIO E TRANSDUTOR LINEAR PARA A UBS SANTO ANTONIO",
      "docs": {
-      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Emenda_100_Faceres_assinado_assinado_59dd3ddbc2.pdf"
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Emenda_100_Faceres_assinado_assinado_bf20dffc61.pdf"
      }
     },
     {
@@ -3598,7 +3598,7 @@
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
      "obj": "CUSTEIO PARA REALIZAÇÃO DE OFICINAS CARNAVALESCAS DESENVOLVIDAS PELA ENTIDADE",
      "docs": {
-      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Ficha_Anexo_I_Peca_Substitutiva_Emenda_215_c767340fe8.pdf"
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/PT_Emenda_215_SMC_8c2af06f8c.pdf"
      }
     },
     {
@@ -3629,7 +3629,10 @@
      "val": 30000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "IMPLEMENTAR AÇÕES DE REVITALIZAÇÃO DOS QUADRILÁTERO CENTRAL, INCLUINDO INTERVENÇÕES URBANAS E POLÍTICAS INCLUSIVAS"
+     "obj": "IMPLEMENTAR AÇÕES DE REVITALIZAÇÃO DOS QUADRILÁTERO CENTRAL, INCLUINDO INTERVENÇÕES URBANAS E POLÍTICAS INCLUSIVAS",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/PT_Emenda_231_SMC_ff2767f477.pdf"
+     }
     },
     {
      "ano": "2026",
@@ -4112,7 +4115,7 @@
   "53": {
    "n": 41,
    "previsto": 3610715.39,
-   "pago": 1583126.6,
+   "pago": 1630526.6,
    "itens": [
     {
      "ano": "2026",
@@ -4282,11 +4285,13 @@
      "ben": "MUNICÍPIO DE SÃO JOSÉ DO RIO PRETO",
      "fin": "MANUTENÇÃO DAS ATIVIDADES DESENVOLVIDAS",
      "val": 50000.0,
-     "pago": 0.0,
-     "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
+     "pago": 47400.0,
+     "sit": "Emenda concluída",
      "obj": "AQUISIÇÃO DE MATERIAL PERMANTENTE",
      "docs": {
-      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Plano_de_Trabalho_Emenda_278_2026_assinado_63c36076f8.pdf"
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/Plano_de_Trabalho_Emenda_278_2026_assinado_63c36076f8.pdf",
+      "contas": "https://novopainel.riopreto.sp.gov.br/uploads/Relatorio_de_Gesto_Emenda_278_Habitacao_assinado_af92ca2878.pdf",
+      "outros": "https://novopainel.riopreto.sp.gov.br/uploads/NF_24344_2026385279_Completo_252f267769.pdf"
      }
     },
     {
@@ -4781,7 +4786,10 @@
      "val": 30000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "PAGAMENTO DE DESPESAS / ATIVIDADES DESENVOLVIDAS"
+     "obj": "PAGAMENTO DE DESPESAS / ATIVIDADES DESENVOLVIDAS",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/PT_Emenda_441_SMC_706799e3e8.pdf"
+     }
     },
     {
      "ano": "2026",
@@ -5356,7 +5364,10 @@
      "val": 30000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "ELABORAÇÃO, ORGANIZAÇÃO E EXECUÇÃO DE EVENTOS CULTURAIS"
+     "obj": "ELABORAÇÃO, ORGANIZAÇÃO E EXECUÇÃO DE EVENTOS CULTURAIS",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/PT_Emenda_82_SMC_f6295edcba.pdf"
+     }
     },
     {
      "ano": "2026",
@@ -5713,7 +5724,10 @@
      "val": 40000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "PAGAMENTO DE PROFISSIONAIS E MATERIAIS PARA PRODUÇÃO DE EVENTO MUSICAL"
+     "obj": "PAGAMENTO DE PROFISSIONAIS E MATERIAIS PARA PRODUÇÃO DE EVENTO MUSICAL",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/PT_Emenda_360_SMC_115442ba0a.pdf"
+     }
     },
     {
      "ano": "2026",
@@ -6122,7 +6136,10 @@
      "val": 30000.0,
      "pago": 0.0,
      "sit": "Recurso disponibilizado na respectiva dotação orçamentária para execuç",
-     "obj": "ELABORAÇÃO, ORGANIZAÇÃO E EXECUÇÃO DE EVENTOS CULTURAIS"
+     "obj": "ELABORAÇÃO, ORGANIZAÇÃO E EXECUÇÃO DE EVENTOS CULTURAIS",
+     "docs": {
+      "plano": "https://novopainel.riopreto.sp.gov.br/uploads/PT_Emenda_116_SMC_829abe766c.pdf"
+     }
     },
     {
      "ano": "2026",

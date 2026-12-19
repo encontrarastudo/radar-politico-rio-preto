@@ -1,11 +1,11 @@
 # Radar Político de Rio Preto
 
-> Site de transparência, com dados oficiais, sobre os 23 vereadores da Câmara Municipal de São José do Rio Preto (SP), mandato 2025–2028. Presença, proposições e votos, com busca por rua/bairro. Atualizado em 18 de dezembro de 2026.
+> Site de transparência, com dados oficiais, sobre os 23 vereadores da Câmara Municipal de São José do Rio Preto (SP), mandato 2025–2028. Presença, proposições e votos, com busca por rua/bairro. Atualizado em 19 de dezembro de 2026.
 
 ## Vereadores (mandato 2025–2028)
 - Abner Tofanelli (PSB): 28 projetos de lei, 556 indicações, 634 requerimentos, 168 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27253
 - Alex de Carvalho (PSB): 18 projetos de lei, 218 indicações, 615 requerimentos, 23 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27258
-- Alexandre Montenegro (PL): 53 projetos de lei, 1690 indicações, 1110 requerimentos, 45 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27250
+- Alexandre Montenegro (PL): 53 projetos de lei, 1690 indicações, 1108 requerimentos, 45 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/27250
 - Anderson Branco (Progressistas): 6 projetos de lei, 408 indicações, 450 requerimentos, 6 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/19428
 - Bruno Marinho (PSB): 8 projetos de lei, 798 indicações, 620 requerimentos, 7 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/23565
 - Bruno Moura (PL): 22 projetos de lei, 827 indicações, 667 requerimentos, 11 moções. Perfil: https://www.riopreto.sp.leg.br/Consulta/vereadores/Vereador/23566
